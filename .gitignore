@@ -1,0 +1,40 @@
+# secrets
+.env
+*.env
+!.env.example
+
+# python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.db
+*.sqlite3
+
+# node
+node_modules/
+dist/
+
+
+# nested git repositories
+**/.git
+**/.git/
+
+# Git backup folders
+**/.git-backup/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Node
+node_modules/
+dist/
